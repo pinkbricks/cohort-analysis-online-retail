@@ -1,7 +1,7 @@
 import pandas as pd
 
 # For single-sheet Online Retail.xlsx:
-df = pd.read_excel("Online Retail.xlsx")
+df = pd.read_excel("./data/Online Retail.xlsx")
 
 # print number of sheets
 print(df.head())
